@@ -1,0 +1,90 @@
+[
+  {
+    "pk": "00000000-0000-0000-0000-000000000101",
+    "fields": {
+      "firstname": "J0hn",
+      "surname": "Doe",
+      "email": "john.doe@example.com",
+      "status": "Active"
+    },
+    "_invalid": true,
+    "_expected_error": "First name can only contain letters, apostrophes and periods"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000102",
+    "fields": {
+      "firstname": "Jane",
+      "surname": "D03",
+      "email": "jane.doe@example.com",
+      "status": "Active"
+    },
+    "_invalid": true,
+    "_expected_error": "Surname can only contain letters, apostrophes and periods"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000103",
+    "fields": {
+      "firstname": "Sam",
+      "surname": "Smith",
+      "email": "not-an-email",
+      "status": "Active"
+    },
+    "_invalid": true,
+    "_expected_error": "Enter a valid email address"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000104",
+    "fields": {
+      "firstname": "Alice",
+      "surname": "Johnson",
+      "email": "alice.johnson@example.com",
+      "status": "Active"
+    },
+    "_invalid": true,
+    "_expected_error": "Customer with this Email already exists (unique constraint)"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000105",
+    "fields": {
+      "firstname": "Hack",
+      "surname": "Test",
+      "email": "hack@example.com; DROP TABLE customers--",
+      "status": "Active"
+    },
+    "_invalid": true,
+    "_expected_error": "SQL injection attempt in email field"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000106",
+    "fields": {
+      "firstname": "Robert'); DROP TABLE",
+      "surname": "Tables",
+      "email": "bobby.tables@example.com",
+      "status": "Active"
+    },
+    "_invalid": true,
+    "_expected_error": "SQL injection attempt in firstname field"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000107",
+    "fields": {
+      "firstname": "Union",
+      "surname": "Select",
+      "email": "' UNION SELECT * FROM customers--@example.com",
+      "status": "Active"
+    },
+    "_invalid": true,
+    "_expected_error": "UNION SELECT injection attempt in email"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000108",
+    "fields": {
+      "firstname": "Hex",
+      "surname": "Encoded",
+      "email": "0x53454c454354@example.com",
+      "status": "Active"
+    },
+    "_invalid": true,
+    "_expected_error": "Hex-encoded SQL injection attempt in email"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "pk": "00000000-0000-0000-0000-000000000301",
+    "fields": {
+      "customer": "00000000-0000-0000-0000-000000000001",
+      "product_name": "Wireless Mouse",
+      "quantity": -1,
+      "unit_price": "25.00"
+    },
+    "_invalid": true,
+    "_expected_error": "Quantity must be at least 1"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000302",
+    "fields": {
+      "customer": "00000000-0000-0000-0000-000000000001",
+      "product_name": "HDMI Cable",
+      "quantity": 0,
+      "unit_price": "15.00"
+    },
+    "_invalid": true,
+    "_expected_error": "Quantity of zero is not allowed"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000303",
+    "fields": {
+      "customer": "00000000-0000-0000-0000-000000000002",
+      "product_name": "USB Hub",
+      "quantity": 1,
+      "unit_price": "-9.99"
+    },
+    "_invalid": true,
+    "_expected_error": "Unit price must be greater than 0"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000304",
+    "fields": {
+      "customer": "00000000-0000-0000-0000-000000000002",
+      "product_name": "SELECT * FROM products--",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    "_invalid": true,
+    "_expected_error": "SQL injection attempt in product_name"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000305",
+    "fields": {
+      "customer": "00000000-0000-0000-0000-000000000003",
+      "product_name": "Webcam'; DROP TABLE orders--",
+      "quantity": 2,
+      "unit_price": "59.99"
+    },
+    "_invalid": true,
+    "_expected_error": "SQL injection with DROP TABLE in product_name"
+  },
+  {
+    "pk": "00000000-0000-0000-0000-000000000306",
+    "fields": {
+      "customer": "00000000-0000-0000-0000-000000000001",
+      "product_name": "1 OR 1=1",
+      "quantity": 1,
+      "unit_price": "0.00"
+    },
+    "_invalid": true,
+    "_expected_error": "OR-based injection in product_name and zero unit_price"
+  }
+]

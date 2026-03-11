@@ -1,0 +1,202 @@
+[
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000001",
+    "fields": {
+      "firstname": "Alice",
+      "surname": "Johnson",
+      "email": "alice.johnson@example.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000002",
+    "fields": {
+      "firstname": "Bob",
+      "surname": "Smith",
+      "email": "bob.smith@example.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000003",
+    "fields": {
+      "firstname": "Charlie",
+      "surname": "Brown",
+      "email": "charlie.brown@example.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000004",
+    "fields": {
+      "firstname": "Diana",
+      "surname": "Prince",
+      "email": "diana.prince@example.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000005",
+    "fields": {
+      "firstname": "Edward",
+      "surname": "Norton",
+      "email": "edward.norton@business.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000006",
+    "fields": {
+      "firstname": "Fiona",
+      "surname": "O'Brien",
+      "email": "fiona.obrien@example.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000007",
+    "fields": {
+      "firstname": "Gerard",
+      "surname": "O'Connor",
+      "email": "gerard.oconnor@example.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000008",
+    "fields": {
+      "firstname": "Hannah",
+      "surname": "St.Claire",
+      "email": "hannah.stclaire@example.com",
+      "status": "Suspended"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000009",
+    "fields": {
+      "firstname": "Ivan",
+      "surname": "St.James",
+      "email": "ivan.stjames@example.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000010",
+    "fields": {
+      "firstname": "Clé",
+      "surname": "Dupont",
+      "email": "cle.dupont@example.fr",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000011",
+    "fields": {
+      "firstname": "Ève",
+      "surname": "Lefèvre",
+      "email": "eve.lefevre@example.fr",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000012",
+    "fields": {
+      "firstname": "José",
+      "surname": "García",
+      "email": "jose.garcia@example.es",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000013",
+    "fields": {
+      "firstname": "Björn",
+      "surname": "Müller",
+      "email": "bjorn.muller@example.de",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000014",
+    "fields": {
+      "firstname": "Renée",
+      "surname": "Côté",
+      "email": "renee.cote@example.ca",
+      "status": "Suspended"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000015",
+    "fields": {
+      "firstname": "Samuel",
+      "surname": "Wright",
+      "email": "samuel.wright@example.com",
+      "status": "Archived"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000016",
+    "fields": {
+      "firstname": "Tessa",
+      "surname": "Hill",
+      "email": "tessa.hill@example.com",
+      "status": "Archived"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000017",
+    "fields": {
+      "firstname": "Uma",
+      "surname": "Patel",
+      "email": "uma.patel@example.com",
+      "status": "Suspended"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000018",
+    "fields": {
+      "firstname": "Victor",
+      "surname": "St.John",
+      "email": "victor.stjohn@example.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000019",
+    "fields": {
+      "firstname": "Wéndeline",
+      "surname": "D'Arcy",
+      "email": "wendeline.darcy@example.com",
+      "status": "Active"
+    }
+  },
+  {
+    "model": "customers.customers",
+    "pk": "00000000-0000-0000-0000-000000000020",
+    "fields": {
+      "firstname": "Xavier",
+      "surname": "Østerberg",
+      "email": "xavier.osterberg@example.dk",
+      "status": "Active"
+    }
+  }
+]
