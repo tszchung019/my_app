@@ -21,12 +21,13 @@ COPY requirements.txt .
 RUN pip install --upgrade pip \
     && pip install -r requirements.txt
 
-# Copy project files
-COPY . .
-
-# Copy and register the entrypoint script
+# Copy entrypoint first and make it executable before copying project files
+# This makes it explicit and easier to spot if the file is missing
 COPY entrypoint.sh /entrypoint.sh
-RUN chmod +x /entrypoint.sh          # make it executable
+RUN chmod +x /entrypoint.sh
+
+# Copy remaining project files
+COPY . .
 
 # Expose Django port
 EXPOSE 8000
