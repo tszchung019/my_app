@@ -1,8 +1,7 @@
 from django.urls import path
-from . import views
+from .views import get_customer, get_order
 
 urlpatterns = [
-    path('customers/', views.members, name='customers'),
-    path('api/get_customer', views.get_customer, name='get_customer'),
-    path('api/get_order', views.get_order, name='get_order'),
+    path('customers/<uuid:customer_id>/', get_customer, name='customer-detail'),
+    path('orders/<uuid:order_id>/', get_order, name='order-detail'),
 ]

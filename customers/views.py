@@ -12,9 +12,9 @@ def members(request):
 
 
 @api_view(['GET'])
-def get_customer(request):
+def get_customer(request, customer_id):
     try:
-        customer = Customers.objects.get(id=request.GET['customerId'])
+        customer = Customers.objects.prefetch_related('customerorder').get(id=customer_id)
         serializer = CustomerSerializer(customer, many=False)
         data = {'customer': serializer.data}
         return Response(data)
@@ -25,9 +25,9 @@ def get_customer(request):
 
 
 @api_view(['GET'])
-def get_order(request):
+def get_order(request, order_id):
     try:
-        order = Orders.objects.get(id=request.GET['orderId'])
+        order = Orders.objects.get(id=order_id)
         serializer = OrderSerializer(order, many=False)
         data = {'order': serializer.data}
         return Response(data)
